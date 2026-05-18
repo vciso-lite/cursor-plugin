@@ -1,0 +1,6 @@
+{
+  "vciso-lite": {
+    "url": "https://mcp.vcisolite.com/mcp",
+    "transport": "http"
+  }
+}

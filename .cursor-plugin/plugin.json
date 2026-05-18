@@ -1,0 +1,13 @@
+{
+  "name": "vciso-lite",
+  "version": "1.0.0",
+  "description": "vCISO Lite MCP plugin — bring your compliance, risk, vendor, and audit data into Cursor. Ask about SOC 2 status, triage findings, attest controls, and run gap analyses directly from your editor.",
+  "author": {
+    "name": "vCISO Lite",
+    "email": "support@vcisolite.com",
+    "url": "https://vcisolite.com"
+  },
+  "keywords": ["vciso", "mcp", "compliance", "soc2", "grc", "security", "audit"],
+  "logo": "logo.svg",
+  "primaryColor": "#f59e0b"
+}
